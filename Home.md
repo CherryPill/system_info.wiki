@@ -13,7 +13,7 @@ The program allows you to take screenshots of the client area and export hardwar
 
 The program is written in C/C++ and uses barebones WindowsAPI for its GUI.
 
-The program is currently x64 only. This program is free software.
+**The program is currently x64 only.** This program is free software.
 
 ***
 
