@@ -11,6 +11,14 @@ The program allows you to take screenshots of the client area and export hardwar
 - XML
 - Simple text
 
+Supports the following operating systems:
+- Windows Vista (x86/x64)
+- Windows 7 (x86/x64)
+- Windows 8/8.1 (x86/x64)
+- Windows 10 (x86/x64)
+
+Might also work on modern Windows Server systems, but I didn't test it.
+
 The program is written in C/C++ and uses barebones WindowsAPI for its GUI.
 
 **The program is currently x64 only.** This program is free software.
