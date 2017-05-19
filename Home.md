@@ -21,7 +21,7 @@ Might also work on modern Windows Server systems, but I didn't test it.
 
 The program is written in C/C++ and uses barebones WindowsAPI for its GUI.
 
-**The program is currently x64 only.** This program is free software.
+This program is free software.
 
 ***
 
