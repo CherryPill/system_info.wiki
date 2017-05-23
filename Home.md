@@ -2,7 +2,7 @@
 
 SystemInfo enables you to view information about the hardware components of your computer. 
 <p align="center">
-<img src="http://i.imgur.com/iJX9Zxe.png/">
+<img src="http://i.imgur.com/o0tNjxy.png">
 </p>
 <hr />
 
